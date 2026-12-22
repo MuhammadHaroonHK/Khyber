@@ -10,7 +10,6 @@ import {
   Target,
   Users,
 } from "lucide-react";
-import { HERO_IMAGE_URL } from "../App";
 import { Reveal } from "../components/Reveal";
 
 function SmoothCounter({ target, suffix = "", duration = 2200, className, style }) {
@@ -106,24 +105,27 @@ const stats = [
 const HomePage = () => {
   return (
     <div className="bg-white text-gray-900 overflow-x-hidden">
-      {/* ─── HERO SECTION (Above the fold: Instant paint, zero LCP delay) ─── */}
+            {/* ─── HERO SECTION (Above the fold: Instant paint, mobile-friendly framing) ─── */}
       <section
         id="home"
-        className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gray-950 text-white"
+        className="relative min-h-[85svh] md:min-h-screen flex items-center justify-center overflow-hidden bg-gray-950 text-white"
       >
         <div className="absolute inset-0 z-0">
           <img
-            src={HERO_IMAGE_URL}
+            src="/Background/khyber_Hero.webp"
             alt="Khyber Model College and School Campus"
+            width={1920}
+            height={1080}
+            loading="eager"
             fetchPriority="high"
-            decoding="async"
-            className="w-full h-full object-cover object-center"
+            decoding="sync"
+            className="w-full h-full object-cover object-[35%_center] sm:object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-gray-950/90 via-gray-950/70 to-gray-950/95" />
+          <div className="absolute inset-0 bg-gradient-to-b from-gray-950/85 via-gray-950/65 to-gray-950/90" />
         </div>
 
-        <div className="container mx-auto px-4 md:px-8 relative z-20 w-full pt-36 lg:pt-44 pb-16 flex flex-col items-center justify-center">
-          <div className="space-y-8 max-w-4xl text-center flex flex-col items-center">
+        <div className="container mx-auto px-4 md:px-8 relative z-20 w-full pt-28 sm:pt-36 lg:pt-44 pb-16 flex flex-col items-center justify-center">
+          <div className="space-y-6 sm:space-y-8 max-w-4xl text-center flex flex-col items-center">
             <h1 className="text-4xl sm:text-5xl md:text-6xl xl:text-7xl font-extrabold leading-tight tracking-tight text-balance">
               <span>THE BEST GUIDELINE</span>
               <br />
@@ -131,9 +133,7 @@ const HomePage = () => {
             </h1>
 
             <p className="text-gray-200 text-base sm:text-lg md:text-xl max-w-2xl leading-relaxed mx-auto">
-              Khyber Model College & School is a trusted educational institution
-              in Akora Khattak, dedicated to shaping future leaders through
-              quality education, discipline, and character development.
+              At Khyber Model College & School (KMCS) Nowshera, we are committed to empowering students through education. We take pride in providing a supportive and challenging environment, where students can grow, explore and achieve their full potential. We believe that education should be accessible, affordable and tailored to meet the needs of a rapidly changing world.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2 w-full">
@@ -156,11 +156,11 @@ const HomePage = () => {
             </div>
 
             {/* Counters */}
-            <div className="grid grid-cols-3 gap-4 sm:gap-6 md:gap-8 pt-8 md:pt-12 w-full max-w-3xl mx-auto">
+            <div className="grid grid-cols-3 gap-3 sm:gap-6 md:gap-8 pt-6 md:pt-12 w-full max-w-3xl mx-auto">
               {stats.map((stat) => (
                 <div
                   key={stat.label}
-                  className="bg-gray-900/85 rounded-2xl p-4 md:p-6 border border-white/15 shadow-xl text-center flex flex-col items-center justify-center"
+                  className="bg-gray-900/85 rounded-2xl p-3 sm:p-4 md:p-6 border border-white/15 shadow-xl text-center flex flex-col items-center justify-center"
                 >
                   <SmoothCounter
                     target={stat.number}
