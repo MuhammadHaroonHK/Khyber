@@ -67,7 +67,7 @@ const AboutPage = () => {
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            currentVideo.play().catch(() => {});
+            currentVideo.play().catch(() => { });
           } else {
             currentVideo.pause();
           }
@@ -145,9 +145,8 @@ const AboutPage = () => {
             <div className="relative aspect-video w-full bg-black">
               <video
                 ref={videoRef}
-                className={`w-full h-full object-cover transition-opacity duration-300 ${
-                  isVideoLoaded ? "opacity-100" : "opacity-0"
-                }`}
+                className={`w-full h-full object-cover transition-opacity duration-300 ${isVideoLoaded ? "opacity-100" : "opacity-0"
+                  }`}
                 muted
                 playsInline
                 loop
@@ -227,9 +226,8 @@ const AboutPage = () => {
                 return (
                   <div
                     key={milestone.year}
-                    className={`relative flex flex-col md:flex-row items-center py-3 md:py-6 pl-10 md:pl-0 ${
-                      isEven ? "md:flex-row" : "md:flex-row-reverse"
-                    }`}
+                    className={`relative flex flex-col md:flex-row items-center py-3 md:py-6 pl-10 md:pl-0 ${isEven ? "md:flex-row" : "md:flex-row-reverse"
+                      }`}
                   >
                     {/* Mobile Timeline Node */}
                     <div
@@ -244,9 +242,8 @@ const AboutPage = () => {
                         delay={80}
                       >
                         <div
-                          className={`bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md hover:border-[#0068A8]/30 transition-all duration-200 ${
-                            isEven ? "md:mr-6" : "md:ml-6"
-                          }`}
+                          className={`bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md hover:border-[#0068A8]/30 transition-all duration-200 ${isEven ? "md:mr-6" : "md:ml-6"
+                            }`}
                         >
                           <span className="inline-block text-xs font-bold text-[#0068A8] bg-[#0068A8]/10 px-3 py-1 rounded-full mb-2">
                             {milestone.year}

@@ -99,11 +99,10 @@ const AcademicsPage = () => {
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => setActiveTab(tab.id)}
-                className={`px-5 py-2.5 text-sm font-semibold transition-colors duration-150 rounded-xl ${
-                  isActive
+                className={`px-5 py-2.5 text-sm font-semibold transition-colors duration-150 rounded-xl ${isActive
                     ? "bg-[#001830] text-white shadow-sm"
                     : "text-gray-600 hover:text-[#001830] hover:bg-gray-100"
-                }`}
+                  }`}
               >
                 {tab.label}
               </button>
