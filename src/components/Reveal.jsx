@@ -60,9 +60,8 @@ export function Reveal({
         transitionDelay: `${delay}ms`,
         transitionDuration: `${duration}ms`,
       }}
-      className={`transition-all ease-out ${
-        isVisible ? styles.visible : styles.hidden
-      } ${className}`}
+      className={`transition-all ease-out ${isVisible ? styles.visible : styles.hidden
+        } ${className}`}
     >
       {children}
     </div>

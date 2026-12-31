@@ -60,13 +60,11 @@ const Navbar = () => {
 
       {/* Main Navbar */}
       <div
-        className={`transition-colors duration-200 text-white ${
-          isScrolled ? "py-2" : "py-3.5"
-        } ${
-          showSolidBg
+        className={`transition-colors duration-200 text-white ${isScrolled ? "py-2" : "py-3.5"
+          } ${showSolidBg
             ? "bg-[#001830]/95 shadow-lg border-b border-white/10"
             : "bg-transparent border-b border-transparent"
-        }`}
+          }`}
       >
         <div className="container mx-auto px-4 flex items-center justify-between">
           {/* Logo */}
@@ -94,15 +92,13 @@ const Navbar = () => {
                 <Link
                   key={link.id}
                   to={link.path}
-                  className={`relative font-medium text-[15px] tracking-wide transition-colors duration-150 hover:text-[#E4E454] ${
-                    isActive ? "text-[#E4E454]" : "text-white"
-                  }`}
+                  className={`relative font-medium text-[15px] tracking-wide transition-colors duration-150 hover:text-[#E4E454] ${isActive ? "text-[#E4E454]" : "text-white"
+                    }`}
                 >
                   {link.label}
                   <span
-                    className={`absolute -bottom-1 left-0 h-[2px] bg-[#188454] w-full origin-left transition-transform duration-200 ${
-                      isActive ? "scale-x-100" : "scale-x-0"
-                    }`}
+                    className={`absolute -bottom-1 left-0 h-[2px] bg-[#188454] w-full origin-left transition-transform duration-200 ${isActive ? "scale-x-100" : "scale-x-0"
+                      }`}
                   />
                 </Link>
               );
@@ -144,11 +140,10 @@ const Navbar = () => {
                     <li key={link.id}>
                       <Link
                         to={link.path}
-                        className={`block py-3 px-3 text-base font-medium rounded-md transition-colors ${
-                          isActive
+                        className={`block py-3 px-3 text-base font-medium rounded-md transition-colors ${isActive
                             ? "bg-[#0068A8]/25 text-[#E4E454]"
                             : "text-white hover:bg-white/5"
-                        }`}
+                          }`}
                       >
                         {link.label}
                       </Link>
