@@ -178,11 +178,10 @@ const GalleryPage = () => {
                   role="tab"
                   aria-selected={isSelected}
                   onClick={() => handleCategoryChange(category)}
-                  className={`px-5 py-2 rounded-xl text-sm font-semibold transition-colors duration-150 whitespace-nowrap ${
-                    isSelected
+                  className={`px-5 py-2 rounded-xl text-sm font-semibold transition-colors duration-150 whitespace-nowrap ${isSelected
                       ? "bg-[#001830] text-white shadow-sm"
                       : "text-gray-600 hover:bg-gray-100 hover:text-[#001830]"
-                  }`}
+                    }`}
                 >
                   {category}
                 </button>

@@ -105,7 +105,7 @@ const stats = [
 const HomePage = () => {
   return (
     <div className="bg-white text-gray-900 overflow-x-hidden">
-            {/* ─── HERO SECTION (Above the fold: Instant paint, mobile-friendly framing) ─── */}
+      {/* ─── HERO SECTION (Above the fold: Instant paint, mobile-friendly framing) ─── */}
       <section
         id="home"
         className="relative min-h-[85svh] md:min-h-screen flex items-center justify-center overflow-hidden bg-gray-950 text-white"
